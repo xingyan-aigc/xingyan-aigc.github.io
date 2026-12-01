@@ -5,7 +5,7 @@
   "files": {
     "adaptation-page.js": "3a130c0c6a70c0e1a7610061416e2d59b58c37ec6f6c38bfe1025c881ba30866",
     "adaptation.html": "dc6717cb35743559319226fc38fd8735d5abdbb5691ec048b0f40b5b84572990",
-    "app.js": "142dd9de5341db8e38bd086b1192fe37ceaf0149b43412ca04929ce29abf04dc",
+    "app.js": "eed606fe9497bdb5c0cbd996830e98f75f6b3578f651943f1a144b8582e3d3d3",
     "assets/apple-touch-icon.png": "ff5828a5c58a7dce3f32eca639cf93863926248d8a93b2396674de5797070e99",
     "assets/mark.svg": "d40bf9b633a145aef2676fc1c59bf71e305cbcfe2bed273762e9bc132d22b55f",
     "assets/site-preview.png": "1430b5e66efe26122aa86db8d9dd4f6df04f52a7f03f409983fc02e2b06e8598",
@@ -14,12 +14,12 @@
     "collection-status.json": "3cf03aaf1e7b29bdd496b78d1d6136a805925f2c1f2f4d2916f3f735ee09734e",
     "collection.html": "7e0dc482c5f938ed93229c1e43f5547236bcd703d171763032b8573d8a2e9f63",
     "header.js": "39626ff2a9eb98de196d3449971ec00ef76807abe03fdfd5513f6f14b84be6b3",
-    "index.html": "eb9c2dce3afb6693f38adeb69159e68900dad9a802be908b55c1275560220389",
+    "index.html": "8f35651cac859dad0ed42370a3b4280e58769cfcba3bcf851bd0339f47d46190",
     "library-controls.mjs": "aaf1c71dc94f9e1cbf7e69a81e3346449122acd87ac02726d1b85f0840fe0f19",
     "library-golden-fingers.mjs": "21d702ebad817b127eebabb67b111926efa76ce9fb028ade95bae39b8dde22b3",
     "library-page.js": "4e684d5110e085fcbcf4012bc78eca2aabe528604c2245793f0269ff3020679a",
     "library-summary.js": "83351c8084e7584ff3c950f8a761731f11d7bbb861df8024e3d65766ff22562e",
-    "library.html": "8dc765e849ffe3fcc3ac0ed6e384e5f40d68898f5299d09ac361fea84d9c626d",
+    "library.html": "8f35651cac859dad0ed42370a3b4280e58769cfcba3bcf851bd0339f47d46190",
     "market-evidence/7667241567446368830.json": "1695ceef1531f5628c3afb24d6a91a917f44c0dad5ff7f285758c6db4c5b942d",
     "market-evidence/7671292222995303486.json": "aa8f49daeec5c360af72eb9a9124a117b4d6b2e93c6c8e92aefa4a660856989b",
     "market-evidence/7676828943585414168.json": "9a6f0f6d7354d91f7f74cc5c9be5d2fe2555b22f09f478fe16ce143b933cec9a",
@@ -664,5 +664,9 @@
     "snapshot.json": "1ae06dc93dbf2b25a06ae96ba7eef7a81531b486facbc15858e14f8a6b601ef8",
     "styles.css": "80029ee3660c84d984d8cd115f818553473d815b2de391854da01b5bc4a511c6",
     "theme.js": "f6c13b0835e917c54e0cfe090d38f624f410c114df71f74c910bf720e2212a77"
+  },
+  "accessRepair": {
+    "date": "2026-12-01",
+    "scope": "static fallback for existing frozen 608 works; no new novels"
   }
 }
